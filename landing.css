@@ -52,4 +52,37 @@ button{
     font-family: 'poppins',sans-serif; 
     
 }
+nav{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;             
+    padding: 20px 40px;
+    width: 100%;
+    box-sizing: border-box;
+    position: absolute;             
+    top: 0; 
+    left: 0;
+    z-index: 10;
+}
+
+nav input{
+    
+        display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 8px;
+    height: 40px;
+    width: 200px;
+    color: white;
+    background-color: #54b2f5;
+    font-family: 'poppins',sans-serif;
+    
+}
+.bar{
+    display: flex;
+    gap: 30px;
+    align-items:center ;
+}
+
 
